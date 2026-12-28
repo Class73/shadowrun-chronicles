@@ -1,0 +1,38 @@
+{
+  "show": "SR - Universal Brotherhood: Blank Destination",
+  "module": "universal-brotherhood",
+  "season": 2,
+  "season_title": "Season 2 — Blank Destination",
+  "version": "flowing-prose rewrite, generated 2026-12-28; balanced adjustment Episodes 12, 16-20 same day",
+  "base_path": "modules/universal-brotherhood/season-02",
+  "cover": "cover.jpg",
+  "web_cover": "modules/universal-brotherhood/season-02/cover.jpg",
+  "narrator_voice": "avocado_v2:vd3_qvd_04581",
+  "loudness_target": "-16 LUFS, true peak about -1.5 dBTP",
+  "episode_count": 1,
+  "total_final_duration_secs": 337.36,
+  "episodes": [
+    {
+      "order": 1,
+      "title": "Start Here — Blank Destination",
+      "filename": "audio/00-start-here-blank-destination.mp3",
+      "script": "scripts/00-start-here-blank-destination.md",
+      "bumper": "Neon Rain (bumper-a)",
+      "spoken_words": 1021,
+      "raw_duration_secs": 326.56,
+      "final_duration_secs": 337.36,
+      "integrated_lufs": -15.96,
+      "true_peak_dbtp": -1.9,
+      "final_size_bytes": 5399809,
+      "season": 2,
+      "episode": 0,
+      "slug": "00-start-here-blank-destination",
+      "audio": "audio/00-start-here-blank-destination.mp3",
+      "cover": "cover.jpg",
+      "web_audio": "modules/universal-brotherhood/season-02/audio/00-start-here-blank-destination.mp3",
+      "web_script": "modules/universal-brotherhood/season-02/scripts/00-start-here-blank-destination.md",
+      "web_cover": "modules/universal-brotherhood/season-02/cover.jpg",
+      "description": "Flowing-prose rewrite of the user's Start Here script for the sequel. Covers where the first story ended, Rina's choice and Fuse's journey in her place, the Redmond passage and proof, and the mandate that begins the harder story."
+    }
+  ]
+}

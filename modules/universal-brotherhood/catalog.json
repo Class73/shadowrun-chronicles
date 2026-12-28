@@ -1,0 +1,25 @@
+{
+  "module": "universal-brotherhood",
+  "title": "Universal Brotherhood",
+  "base_path": "modules/universal-brotherhood",
+  "seasons": [
+    {
+      "season": 1,
+      "title": "Season 1",
+      "base_path": "modules/universal-brotherhood/season-01",
+      "manifest": "modules/universal-brotherhood/season-01/audio-manifest.json",
+      "cover": "modules/universal-brotherhood/season-01/cover.jpg",
+      "episode_count": 22,
+      "total_final_duration_secs": 10935.84
+    },
+    {
+      "season": 2,
+      "title": "Season 2 — Blank Destination",
+      "base_path": "modules/universal-brotherhood/season-02",
+      "manifest": "modules/universal-brotherhood/season-02/audio-manifest.json",
+      "cover": "modules/universal-brotherhood/season-02/cover.jpg",
+      "episode_count": 1,
+      "total_final_duration_secs": 337.36
+    }
+  ]
+}
