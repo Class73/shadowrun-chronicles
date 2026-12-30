@@ -18,8 +18,8 @@
       "base_path": "modules/universal-brotherhood/season-02",
       "manifest": "modules/universal-brotherhood/season-02/audio-manifest.json",
       "cover": "modules/universal-brotherhood/season-02/cover.jpg",
-      "episode_count": 1,
-      "total_final_duration_secs": 337.36
+      "episode_count": 19,
+      "total_final_duration_secs": 7347.52
     }
   ]
 }
