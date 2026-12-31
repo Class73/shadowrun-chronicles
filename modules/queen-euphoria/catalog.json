@@ -1,0 +1,16 @@
+{
+  "module": "queen-euphoria",
+  "title": "Queen Euphoria",
+  "base_path": "modules/queen-euphoria",
+  "seasons": [
+    {
+      "season": 1,
+      "title": "Season 1",
+      "base_path": "modules/queen-euphoria/season-01",
+      "manifest": "modules/queen-euphoria/season-01/audio-manifest.json",
+      "cover": "modules/queen-euphoria/season-01/cover.jpg",
+      "episode_count": 16,
+      "total_final_duration_secs": 6434.08
+    }
+  ]
+}
