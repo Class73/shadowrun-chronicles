@@ -1,0 +1,16 @@
+{
+  "module": "bottled-demon",
+  "title": "Bottled Demon",
+  "base_path": "modules/bottled-demon",
+  "seasons": [
+    {
+      "season": 1,
+      "title": "Season 1",
+      "base_path": "modules/bottled-demon/season-01",
+      "manifest": "modules/bottled-demon/season-01/audio-manifest.json",
+      "cover": "modules/bottled-demon/season-01/cover.jpg",
+      "episode_count": 8,
+      "total_final_duration_secs": 2628.4
+    }
+  ]
+}
